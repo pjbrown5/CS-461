@@ -20,6 +20,7 @@ This project demonstrates algorithmic reasoning, graph reachability analysis, an
  Converts a DFA into an equivalent Turing Machine decider that halts on all inputs and accepts or rejects according to the DFA’s language.
 
 
+
 How to Run
 
 Make sure Node.js is installed.
