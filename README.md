@@ -1,4 +1,5 @@
 DFA Program Collection
+
 A collection of Node.js programs for constructing, validating, and analyzing Deterministic Finite Automata (DFAs), including determining whether a DFA recognizes the empty language and converting a DFA into a Turing Machine decider (TM-D).
 This project demonstrates algorithmic reasoning, graph reachability analysis, and formal language concepts implemented in clear, modular JavaScript.
 
